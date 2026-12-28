@@ -1,0 +1,3 @@
+Column,Missing_Count,Median_Imputed_Mean,KNN_Imputed_Mean
+income,48,83180.0,82808.88333333333
+credit_score,49,576.0,588.538775510204

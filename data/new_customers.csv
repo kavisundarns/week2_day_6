@@ -1,0 +1,4 @@
+customer_id,age,income,loan_amount,credit_score,employment_years,interest_rate,existing_debt,employment_type,education,loan_purpose,application_date
+3001,25,25000,1200000,380,1,22.0,350000,Self-employed,School,Personal,2026-12-28
+3002,42,120000,200000,800,15,8.0,20000,Salaried,Postgraduate,Home,2026-12-28
+3003,35,65000,500000,650,7,14.0,100000,Business,Graduate,Vehicle,2026-12-28

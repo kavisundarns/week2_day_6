@@ -1,0 +1,7 @@
+Cluster,Customer_Count,Segment_Description
+0,299,"Lower income, Lower loan demand, Higher credit score"
+1,323,"Lower income, Higher loan demand, Lower credit score"
+2,319,"Higher income, Higher loan demand, Higher credit score"
+3,291,"Higher income, Lower loan demand, Higher credit score"
+4,271,"Lower income, Lower loan demand, Lower credit score"
+5,297,"Higher income, Higher loan demand, Lower credit score"

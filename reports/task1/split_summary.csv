@@ -1,0 +1,4 @@
+Dataset,Records,Percentage
+Training,1800,60
+Validation,600,20
+Testing,600,20

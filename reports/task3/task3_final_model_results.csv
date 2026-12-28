@@ -1,0 +1,9 @@
+Model,Learning_Type,Metric,Score
+Logistic Regression,Classification,Validation Accuracy,0.73
+Decision Tree,Classification,Validation Accuracy,0.6616666666666666
+Random Forest,Classification,Validation Accuracy,0.715
+XGBoost,Classification,Validation Accuracy,0.715
+Linear Regression,Regression,Validation R2,-0.002689576743083677
+Ridge,Regression,Validation R2,-0.002686567470933765
+Lasso,Regression,Validation R2,-0.00234029327760088
+K-Means (K=6),Clustering,Training Silhouette Score,0.2814997726274444

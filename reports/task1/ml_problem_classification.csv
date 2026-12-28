@@ -1,0 +1,5 @@
+Problem,Learning_Type,Task_Type,Reason
+Spam Detection,Supervised,Classification,Uses labelled spam and non-spam emails
+Customer Segmentation,Unsupervised,Clustering,Groups customers without predefined labels
+House Price Prediction,Supervised,Regression,Predicts a known continuous target
+Anomaly Detection,Unsupervised,Anomaly Detection without labels,Identifies unusual patterns without labels

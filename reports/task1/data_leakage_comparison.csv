@@ -1,0 +1,3 @@
+Method,Validation_Accuracy
+Incorrect - Before Split,0.705
+Correct - After Split,0.705

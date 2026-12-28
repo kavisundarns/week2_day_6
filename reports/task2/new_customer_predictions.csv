@@ -1,0 +1,4 @@
+Customer_ID,Predicted_Default,Default_Probability,Prediction
+3001,1,0.9797,Predicted Default
+3002,0,0.0279,Predicted Non-Default
+3003,0,0.1988,Predicted Non-Default
